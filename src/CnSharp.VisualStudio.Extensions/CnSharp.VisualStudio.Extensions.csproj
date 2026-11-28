@@ -45,7 +45,7 @@
     <Authors>CnSharp</Authors>
     <Name></Name>
     <Title>VsSharp</Title>
-    <Version>18.0.0</Version>
+    <Version>18.0.1</Version>
     <Company>CnSharp Studio</Company>
     <Description>A VSIX toolkit.</Description>
     <Copyright>Copyright © CnSharp Studio 2015-2026</Copyright>
@@ -61,6 +61,8 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.VisualStudio.SDK">
       <Version>18.0.41891</Version>
+      <!-- VS SDK assemblies are provided by the VS/SSMS host at runtime; do not ship them -->
+      <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
