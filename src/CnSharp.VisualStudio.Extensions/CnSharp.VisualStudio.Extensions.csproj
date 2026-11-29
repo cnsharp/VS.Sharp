@@ -46,7 +46,7 @@
     <Name>
     </Name>
     <Title>VsSharp</Title>
-    <Version>15.0.1</Version>
+    <Version>15.0.2</Version>
     <Company>CnSharp Studio</Company>
     <Description>A VSIX toolkit.</Description>
     <Copyright>Copyright © CnSharp Studio 2015-2025</Copyright>
@@ -63,6 +63,8 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.VisualStudio.SDK">
       <Version>15.0.0</Version>
+      <!-- VS SDK assemblies are provided by the VS/SSMS host at runtime; do not ship them -->
+      <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
   </ItemGroup>
   <ItemGroup>
